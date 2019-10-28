@@ -1,6 +1,6 @@
 # Installation
 ```bash
-$ 
+$ git clone https://github.com/susanBuck/e2framework MyApp
 ```
 
 Create a `.env` file:
